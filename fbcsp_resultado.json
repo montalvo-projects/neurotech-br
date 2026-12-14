@@ -1,0 +1,48 @@
+{
+  "sujeitos": {
+    "1": {
+      "csp": 0.6069,
+      "csp_desvio": 0.0129,
+      "fbcsp": 0.7361,
+      "fbcsp_desvio": 0.0351,
+      "ganho_pontos": 12.92,
+      "epocas": 576
+    },
+    "2": {
+      "csp": 0.4583,
+      "csp_desvio": 0.0326,
+      "fbcsp": 0.5014,
+      "fbcsp_desvio": 0.0451,
+      "ganho_pontos": 4.31,
+      "epocas": 576
+    }
+  },
+  "bandas": [
+    [
+      8,
+      12
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      16,
+      20
+    ],
+    [
+      20,
+      24
+    ],
+    [
+      24,
+      28
+    ],
+    [
+      28,
+      32
+    ]
+  ],
+  "media_csp": 0.5326,
+  "media_fbcsp": 0.6187499999999999
+}
