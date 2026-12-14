@@ -1,48 +1,51 @@
 {
   "sujeitos": {
     "1": {
-      "csp": 0.6069,
-      "csp_desvio": 0.0129,
-      "fbcsp": 0.7361,
-      "fbcsp_desvio": 0.0351,
-      "ganho_pontos": 12.92,
-      "epocas": 576
+      "csp": 0.607,
+      "fbcsp": 0.736,
+      "ganho_pontos": 12.9
     },
     "2": {
-      "csp": 0.4583,
-      "csp_desvio": 0.0326,
-      "fbcsp": 0.5014,
-      "fbcsp_desvio": 0.0451,
-      "ganho_pontos": 4.31,
-      "epocas": 576
+      "csp": 0.458,
+      "fbcsp": 0.501,
+      "ganho_pontos": 4.3
+    },
+    "3": {
+      "csp": 0.693,
+      "fbcsp": 0.769,
+      "ganho_pontos": 7.6
+    },
+    "4": {
+      "csp": 0.488,
+      "fbcsp": 0.582,
+      "ganho_pontos": 9.4
+    },
+    "5": {
+      "csp": 0.488,
+      "fbcsp": 0.675,
+      "ganho_pontos": 18.7
+    },
+    "6": {
+      "csp": 0.435,
+      "fbcsp": 0.506,
+      "ganho_pontos": 7.1
+    },
+    "7": {
+      "csp": 0.622,
+      "fbcsp": 0.721,
+      "ganho_pontos": 9.9
+    },
+    "8": {
+      "csp": 0.714,
+      "fbcsp": 0.8,
+      "ganho_pontos": 8.6
+    },
+    "9": {
+      "csp": 0.662,
+      "fbcsp": 0.637,
+      "ganho_pontos": -2.5
     }
   },
-  "bandas": [
-    [
-      8,
-      12
-    ],
-    [
-      12,
-      16
-    ],
-    [
-      16,
-      20
-    ],
-    [
-      20,
-      24
-    ],
-    [
-      24,
-      28
-    ],
-    [
-      28,
-      32
-    ]
-  ],
-  "media_csp": 0.5326,
-  "media_fbcsp": 0.6187499999999999
+  "media_csp": 0.5741,
+  "media_fbcsp": 0.6586
 }
