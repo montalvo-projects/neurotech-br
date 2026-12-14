@@ -37,35 +37,56 @@ bug — é a realidade de BCI. Cerca de 15% a 30% das pessoas são "BCI-illitera
 simplesmente não produz o padrão que o algoritmo procura. Um sistema honesto precisa detectar isso
 e dizer, em vez de fingir que funciona para todos.
 
-## FBCSP: o salto de método
+## FBCSP: o salto de método — nos 9 sujeitos
 
-Depois do CSP simples, troquei para **Filter Bank CSP** — CSP em seis bandas de frequência em vez
-de uma. Mesma validação cruzada, mesmos dados, para a diferença ser real.
+**Filter Bank CSP** (CSP em seis bandas) contra o CSP simples, nos 9 voluntários da base.
+Mesma validação cruzada de 5 dobras.
 
 | Sujeito | CSP simples | **FBCSP** | Ganho |
 |---|---|---|---|
-| 1 | 60,7% | **73,6%** | **+12,9 pontos** |
-| 2 | 45,8% | **50,1%** | +4,3 pontos |
-| **Média** | **53,3%** | **61,9%** | **+8,6 pontos** |
+| 1 | 60,7% | **73,6%** | +12,9 |
+| 2 | 45,8% | 50,1% | +4,3 |
+| 3 | 69,3% | **76,9%** | +7,6 |
+| 4 | 48,8% | 58,2% | +9,4 |
+| 5 | 48,8% | **67,5%** | **+18,8** |
+| 6 | 43,5% | 50,6% | +7,1 |
+| 7 | 62,2% | **72,1%** | +9,9 |
+| 8 | 71,4% | **80,0%** | +8,6 |
+| 9 | 66,2% | 63,7% | **−2,5** |
+| **Média** | **57,4%** | **65,9%** | **+8,4** |
 
-**O sujeito 1 chegou a 73,6%** — dentro da faixa da literatura (65–80%), com um método clássico e
-sem nenhum ajuste fino. Isso muda a conversa: não é mais "abaixo do esperado", é "dentro do
-esperado com o método básico da área".
+**Acaso: 25%.** O FBCSP ganhou em **8 dos 9 sujeitos**.
 
-**O sujeito 2 é o caso mais interessante do projeto.** Ele subiu só 4,3 pontos e continua perto do
-acaso. Isso não é falha do FBCSP: é o retrato do "BCI-illiterate" de verdade. Um sistema honesto
-precisa **identificar essa pessoa e dizer**, não entregar 50% fingindo que funciona.
+### O que este número significa
+
+**65,9% de média está dentro da faixa da literatura** (65–80% nesta base) — com um método
+clássico, sem ajuste fino por sujeito, sem seleção de voluntários. **O sujeito 8 chegou a 80,0%**,
+o teto da faixa publicada.
+
+### E as três verdades que o resultado carrega
+
+**1. O FBCSP não ganha sempre.** O sujeito 9 **piorou** 2,5 pontos. Acontece: com mais bandas vem
+mais dimensionalidade, e em alguns cérebros isso atrapalha em vez de ajudar. Um relatório que
+mostrasse só a média esconderia isso.
+
+**2. A média não conta a história.** A amplitude do ganho foi de **−2,5 a +18,8 pontos**. O sujeito
+5 saltou 18,8 pontos; o 2 subiu só 4,3 e continua perto do acaso. **O mesmo método muda de
+comportamento de pessoa para pessoa** — é a natureza de BCI.
+
+**3. Os "BCI-illiterate" continuam lá.** Sujeitos 2 (50,1%) e 6 (50,6%) estão praticamente no
+acaso, com o melhor método clássico aplicado. Isso não é falha de implementação: é a limitação
+fisiológica de uma parcela real da população. **Um sistema honesto precisa detectar isso antes de
+prometer controle a alguém** — é o passo 5 da lista abaixo.
 
 ## Próximos passos técnicos, em ordem de retorno
 
-1. ~~**Filtro espacial por banda (FBCSP)**~~ — feito: +8,6 pontos na média.
-2. **Ajuste por sujeito** — calibrar com dados do próprio voluntário, não com a média. É o que
-   costuma levar os 73% do sujeito 1 para 80%.
-3. **Teste entre sujeitos** — treinar em 8 e testar no nono. Deve cair bastante; é o número que
-   mostra se o sistema generaliza ou só decora.
+1. ~~**Filtro espacial por banda (FBCSP)**~~ — feito: **+8,4 pontos na média**, ganho em 8 de 9.
+2. **Ajuste por sujeito** — calibrar com dados do próprio voluntário. É o que costuma levar os
+   73–80% para 85%+ nos sujeitos que respondem.
+3. **Teste entre sujeitos** — treinar em 8 e testar no nono. É o número que mostra se o sistema
+   generaliza ou só decora.
 4. **Rejeição de artefato** — piscada e movimento de mandíbula contaminam tudo.
-5. **Detector de "BCI-illiterate"** — antes de prometer controle, o sistema mede se aquele cérebro
-   responde. É o que separa um projeto honesto de um enganoso.
+5. **Detector de "BCI-illiterate"** — antes de prometer controle, medir se aquele cérebro responde.
 
 ## Como reproduzir
 
